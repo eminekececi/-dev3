@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Basit örnek personel kaydı. -->
+<personel>
+  <id>1001</id>
+  <ad>Ayse</ad>
+  <soyad>K</soyad>
+  <email>ayse.k@example.com</email>
+  <telefon>+9055555555555</telefon>
+  <departman>Ar-Ge</departman>
+  <unvan>Test Mühendisi</unvan>
+  <tam_zamanli>true</tam_zamanli>
+
+  <beceriler>
+    <beceri>5G</beceri>
+    <beceri>Linux</beceri>
+    <beceri>Python</beceri>
+  </beceriler>
+</personel>

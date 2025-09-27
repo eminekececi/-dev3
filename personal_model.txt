@@ -1,0 +1,11 @@
+| Alan                | Tip                 |   Kısıt/Not                                 |
+| ------------------- | ------------------- |  -----------------------------------------  |
+| id                  | integer             |   Pozitif tamsayı                           |
+| ad                  | string              |   —                                         |
+| soyad               | string              |   —                                         |
+| email               | string              |   Geçerli e-posta                           |
+| telefon             | string              |   E.164 formatı önerilir (`+90...`)         |
+| departman           | string              |   Örn: “Ar-Ge”, “BT”, “IK”                  |
+| unvan               | string              |   —                                         |
+| tam_zamanli         | boolean             |  `true`/`false`                             |
+| beceriler           | array<string>       |   Örn: “5G”, “Linux”                        |

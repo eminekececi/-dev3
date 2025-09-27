@@ -1,0 +1,14 @@
+personel:
+  id: 1001
+  ad: "Ayse"
+  soyad: "K"
+  email: "a.k@example.com"
+  telefon: "+905555555555"
+  departman: "Ar-Ge"
+  unvan: "Test Mühendisi"
+  tam_zamanli: true
+
+  beceriler:
+    - "5G"
+    - "Linux"
+    - "Python"
